@@ -1,0 +1,1 @@
+to start the bot write in terminal node bot.js
